@@ -1,7 +1,7 @@
-# Workload Frequency Plan
+# Workload Frequency Plan (Final)
 
-- Traveler ID lookup: ~200 times/day (support frequent user lookups)
-- Top 5 destinations: ~1 time/day (reporting)
-- Average total trip cost: ~100 times/day (dashboards/monitoring)
-- Most common accommodation type: ~50 times/day (insight/reporting)
-- Max single-trip spend: ~1 time/year (audit/analyst deep-dive)
+- Query 1 — Max single-trip spend (multiple entities join): ~1/year
+- Query 2 — Top 5 most visited destinations (aggregation): ~1/day
+- Query 3 — Traveler ID lookup (simple lookup): ~200/day
+- Query 4 — Average total cost (accommodation + transportation): ~100/day
+- Query 5 — Most common accommodation type (group + rank): ~50/day

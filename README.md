@@ -39,3 +39,8 @@ expected frequencies (e.g., high-frequency lookups vs. lower-frequency analytics
 ## Notes
 - Original course deployment ran on Google Cloud (class environment).
 - Data not included due to course policies; scripts are reproducible against compatible schema.
+## Indexing & Performance Artifacts
+- `sql/create_indexes.sql` — indexes implemented for workload
+- `workload/explain-analyze/` — before/after EXPLAIN ANALYZE plans
+- `reports/performance-summary.md` — timing deltas and notes
+- `reports/rationale-and-recs.md` — index rationale and trade-offs

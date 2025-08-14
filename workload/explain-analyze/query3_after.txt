@@ -1,0 +1,8 @@
+EXPLAIN ANALYZE SELECT traveler_id
+FROM traveler
+WHERE traveler_name = 'Kim Nguyen';
+
+Index Scan using idx_traveler_name on traveler
+  Index Cond: (traveler_name = 'Kim Nguyen')
+Planning Time: 0.524 ms
+Execution Time: 0.102 ms

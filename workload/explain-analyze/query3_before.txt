@@ -1,0 +1,8 @@
+EXPLAIN ANALYZE SELECT traveler_id
+FROM traveler
+WHERE traveler_name = 'Kim Nguyen';
+
+Seq Scan on traveler
+  Filter: (traveler_name = 'Kim Nguyen')
+Planning Time: 0.320 ms
+Execution Time: 0.110 ms
